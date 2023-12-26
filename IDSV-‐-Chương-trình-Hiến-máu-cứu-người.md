@@ -1,0 +1,2 @@
+Hòa chung không khí và lan tỏa nghĩa cử hiến máu nhân đạo của toàn thể người lao động tại KCN Amata, đại diện Ban Giám đốc - Anh Trần Tiến Mạnh (Giám đốc điều hành) cùng CBNV chi nhánh IDSV tại miền Nam đã nhiệt tình hưởng ứng tham gia hoạt động cao đẹp này.
+[https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuong-trinh-hien-mau-cuu-nguoi.html](https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuong-trinh-hien-mau-cuu-nguoi.html)
