@@ -1,0 +1,2 @@
+Chúc AE có một ngày sinh nhật thật vui vẻ và ý nghĩa. Chúc cho những dự định và ước muốn của AE sớm thành hiện thực và đặc biệt luôn đồng hành cùng IDSV trên chặng đường sắp tới!
+[https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuc-mung-sinh-nhat-cac-thanh-vien-thang-2.html](https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuc-mung-sinh-nhat-cac-thanh-vien-thang-2.html)
