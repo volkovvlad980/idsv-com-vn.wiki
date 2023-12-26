@@ -1,0 +1,3 @@
+6 năm một hành trình, IDSV không ngừng lớn mạnh, phát triển, vươn xa và ngày càng khẳng định vị thế của mình trên thị trường kiểm soát côn trùng gây hại tại Việt Nam.
+Trong những năm gần đây tại Việt Nam, ngành kiểm soát dịch hại ngày càng được coi trọng. Các công ty Pest Control cũng dần được hình thành và phát triển lớn mạnh. Cuộc đua về chất lượng dịch vụ diễn ra ở mọi nơi, mọi ngóc ngách là những thách thức buộc Ban lãnh đạo và toàn thể Công ty ID Service Việt nam luôn phải suy nghĩ và đổi mới không ngừng.
+[https://idsv.com.vn/vi/con-nguoi-idsv/ky-niem-6-nam-thanh-lap-cong-ty-28-6-2022.html](https://idsv.com.vn/vi/con-nguoi-idsv/ky-niem-6-nam-thanh-lap-cong-ty-28-6-2022.html)
