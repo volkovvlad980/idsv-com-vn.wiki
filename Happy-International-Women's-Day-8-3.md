@@ -1,0 +1,3 @@
+Nhân ngày Quốc tế phụ nữ, toàn thể nam nhân trong IDSV chúc các chị em có một ngày 8/3 trọn vẹn niềm vui, xinh đẹp rạng rỡ và ngập tràn hạnh phúc bên gia đình và người thương.
+Không chỉ quan tâm tới chị em công ty, mà BHD còn quan tâm tới cả các người vợ của CBNV Nam IDSV bằng cách đại diện các CBNV nam nhận quà cho vợ. 
+[https://idsv.com.vn/vi/con-nguoi-idsv/happy-international-women-s-day-8-3.html](https://idsv.com.vn/vi/con-nguoi-idsv/happy-international-women-s-day-8-3.html)
