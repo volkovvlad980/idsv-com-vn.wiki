@@ -1,0 +1,3 @@
+Mừng sinh nhật cán bộ nhân viên tại IDSV
+Với phương châm “con người là tài sản lớn nhất của doanh nghiệp”. Trong năm vừa qua, được sự chấp thuận của Ban Lãnh đạo Công ty. Công đoàn Công ty TNHH ID Service Việt Nam đã tổ chức mừng sinh nhật cho nhân viên và người lao động của Công ty. Đây là hoạt động thiết thực thể hiện sự quan tâm đặc biệt của Ban Lãnh đạo Công ty dành cho thành viên của mình và cũng là một nét đẹp truyền thống trong văn hóa doanh nghiệp.
+[https://idsv.com.vn/vi/con-nguoi-idsv/to-chuc-sinh-nhat.html](https://idsv.com.vn/vi/con-nguoi-idsv/to-chuc-sinh-nhat.html)
