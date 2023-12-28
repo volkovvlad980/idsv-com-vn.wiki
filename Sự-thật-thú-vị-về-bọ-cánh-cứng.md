@@ -1,0 +1,3 @@
+Bọ cánh cứng thuộc bộ côn trùng Coleoptera, đây là bộ côn trùng với số lượng lớn nhất. Có hơn 250,000 loài bọ cánh cứng trên thế giới và được phân bố rộng rãi.
+Ấu trùng của loài bọ cánh cứng có thể gây ra thiệt hại nghiêm trọng cho cây trồng. Vì vậy chúng ta nên có biện pháp phòng trừ đối với loại côn trùng này.
+[https://idsv.com.vn/vi/kiem-soat-con-trung/con-trung-khac/su-that-thu-vi-ve-bo-canh-cung.html](https://idsv.com.vn/vi/kiem-soat-con-trung/con-trung-khac/su-that-thu-vi-ve-bo-canh-cung.html)
