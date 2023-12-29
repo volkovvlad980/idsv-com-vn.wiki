@@ -1,0 +1,2 @@
+Keo dính chuột là phương pháp bẫy chuột bằng một loại keo có thành phần chính là dầu công nghiệp khoảng 70%, thành phần còn lại là keo latex (10%), colopan (18%), nước (2%). Hỗn hợp này tạo thành một loại chất kết dính cực mạnh. Keo dính chuột thường ở dạng lỏng quánh, có màu trong suốt hoặc trắng ngà, nâu sẫm.
+[https://idsv.com.vn/vi/kiem-soat-con-trung/chuot/cong-dung-cua-keo-dinh-chuot.html](https://idsv.com.vn/vi/kiem-soat-con-trung/chuot/cong-dung-cua-keo-dinh-chuot.html)
