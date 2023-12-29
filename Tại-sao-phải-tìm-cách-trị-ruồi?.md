@@ -1,0 +1,2 @@
+Hình ảnh những con ruồi từ bãi rác, bãi phân… mang theo chất bẩn trên chân, thân, vòi rồi đậu vào bàn ghế, vật dụng, thức ăn, nhà cửa, thậm chí trên cơ thể đã gây một cảm giác khó chịu. Bên cạnh đó, sự xuất hiện của ruồi là dấu hiệu của vấn đề mất vệ sinh.
+[https://idsv.com.vn/vi/kiem-soat-con-trung/ruoi/chia-se-cach-tri-ruoi-cuc-ky-don-gian.html](https://idsv.com.vn/vi/kiem-soat-con-trung/ruoi/chia-se-cach-tri-ruoi-cuc-ky-don-gian.html)
