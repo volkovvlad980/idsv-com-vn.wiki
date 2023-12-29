@@ -1,0 +1,3 @@
+Chúc hai bạn và gia đình có một ngày vui thật trọn vẹn trong những lời chúc phúc của họ hàng và bạn bè. Hai bạn hãy nắm tay nhau vượt qua mọi khó khăn, thử thách trong cuộc sống, luôn trân trọng và yêu thương nhau trong từng khoảnh khắc nhé.
+Gia đình IDSV - Kiểm soát côn trùng Nhật Bản chúc mừng hạnh phúc của chú rể Quang Tuấn
+[https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuc-mung-hanh-phuc-quang-tuan-nhan-vien-ky-thuat-mien-bac.html](https://idsv.com.vn/vi/con-nguoi-idsv/idsv-chuc-mung-hanh-phuc-quang-tuan-nhan-vien-ky-thuat-mien-bac.html)
