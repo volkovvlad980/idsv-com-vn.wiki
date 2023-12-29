@@ -1,0 +1,3 @@
+Với những lá lộc may mắn và nhiều giá trị bất ngờ thông qua các trò chơi mini game, toàn thể CBNV Công ty IDSV đã cùng nhau vui xuân hái lộc đầu năm.
+Lộc ở đây không chỉ là tài lộc, còn là may mắn bình an, của sinh trưởng dồi dào, tượng trưng cho những gì tươi mới được hình thành dù có khó khăn, khắc nghiệt đến thế nào. Sau cơn mưa trời lại sáng và nhiều điều bất ngờ đang chờ đón chúng ta phía trước.
+[https://idsv.com.vn/vi/su-kien/idsv-to-chuc-mini-game-hai-loc-dau-xuan.html](https://idsv.com.vn/vi/su-kien/idsv-to-chuc-mini-game-hai-loc-dau-xuan.html)
